@@ -35,5 +35,9 @@
     "hooks": {
       "pre-commit": "npm test"
     }
+  },
+  "overrides": {
+    "flatted": "^3.4.2",
+    "tmp": "^0.2.6"
   }
 }
